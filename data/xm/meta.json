@@ -7,8 +7,8 @@
  "last_thermal_date": "2026-11-30",
  "last_demand_date": "2026-11-30",
  "chunks": {
-  "chunks_ok": 6,
-  "chunks_fail": 0
+  "chunks_ok": 0,
+  "chunks_fail": 6
  },
- "updated_utc": "2026-12-03T18:22Z"
+ "updated_utc": "2026-12-03T21:09Z"
 }

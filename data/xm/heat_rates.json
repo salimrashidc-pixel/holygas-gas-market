@@ -2,7 +2,7 @@
  "unit": "MBTU/MWh",
  "method": "median implied HR, trailing 30d, bounds 4-20",
  "plants": {
-  "BARRANQUILLA 3": 13.86,
+  "BARRANQUILLA 3": 13.84,
   "BARRANQUILLA 4": 14.04,
   "DRUMMOND": 9.85,
   "FLORES 4 CC": 7.85,

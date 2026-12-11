@@ -2,13 +2,13 @@
  "unit": "MBTU/MWh",
  "method": "median implied HR, trailing 30d, bounds 4-20",
  "plants": {
-  "BARRANQUILLA 3": 13.86,
-  "BARRANQUILLA 4": 14.08,
+  "BARRANQUILLA 3": 13.94,
+  "BARRANQUILLA 4": 14.09,
   "DRUMMOND": 9.85,
   "FLORES 4 CC": 7.85,
   "FLORES I CC": 8.33,
   "GUAJIRA 1": 13.1,
-  "GUAJIRA 2": 13.62,
+  "GUAJIRA 2": 4.8,
   "MERILECTRICA 1": 13.2,
   "PROELECTRICA 1": 9.57,
   "TEBSAB CC": 8.26,
@@ -16,9 +16,9 @@
   "TERMOCENTRO CC": 12.38,
   "TERMOVALLE CC": 7.97,
   "TERMOYOPAL 1": 15.81,
-  "TERMOYOPAL 2": 14.66,
-  "TERMOYOPAL G3": 10.12,
-  "TERMOYOPAL G4": 10.3,
+  "TERMOYOPAL 2": 14.63,
+  "TERMOYOPAL G3": 10.11,
+  "TERMOYOPAL G4": 10.29,
   "TESORITO": 8.66
  }
 }

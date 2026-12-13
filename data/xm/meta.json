@@ -4,11 +4,11 @@
   "2026-11-08",
   "2026-12-13"
  ],
- "last_thermal_date": "2026-12-09",
- "last_demand_date": "2026-12-09",
+ "last_thermal_date": "2026-12-10",
+ "last_demand_date": "2026-12-10",
  "chunks": {
   "chunks_ok": 6,
   "chunks_fail": 0
  },
- "updated_utc": "2026-12-13T08:06Z"
+ "updated_utc": "2026-12-13T10:09Z"
 }

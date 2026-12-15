@@ -3,7 +3,7 @@
  "method": "median implied HR, trailing 30d, bounds 4-20",
  "plants": {
   "BARRANQUILLA 3": 14.02,
-  "BARRANQUILLA 4": 14.09,
+  "BARRANQUILLA 4": 14.15,
   "DRUMMOND": 9.85,
   "FLORES 4 CC": 7.85,
   "FLORES I CC": 8.33,
@@ -19,6 +19,6 @@
   "TERMOYOPAL 2": 14.58,
   "TERMOYOPAL G3": 10.11,
   "TERMOYOPAL G4": 10.28,
-  "TESORITO": 8.64
+  "TESORITO": 8.65
  }
 }

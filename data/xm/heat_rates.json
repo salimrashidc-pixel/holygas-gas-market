@@ -3,15 +3,15 @@
  "method": "median implied HR, trailing 30d, bounds 4-20",
  "plants": {
   "BARRANQUILLA 3": 13.86,
-  "BARRANQUILLA 4": 14.12,
+  "BARRANQUILLA 4": 14.09,
   "DRUMMOND": 9.87,
-  "FLORES 4 CC": 7.86,
+  "FLORES 4 CC": 7.87,
   "FLORES I CC": 8.35,
   "GUAJIRA 1": 13.1,
   "GUAJIRA 2": 14.98,
   "MERILECTRICA 1": 11.42,
   "PROELECTRICA 1": 9.63,
-  "TEBSAB CC": 8.28,
+  "TEBSAB CC": 8.29,
   "TERMOCANDELARIA CC": 7.47,
   "TERMOEMCALI CC": 9.25,
   "TERMOVALLE CC": 6.93,
@@ -19,6 +19,6 @@
   "TERMOYOPAL 2": 14.28,
   "TERMOYOPAL G3": 10.12,
   "TERMOYOPAL G4": 10.26,
-  "TESORITO": 8.66
+  "TESORITO": 8.67
  }
 }

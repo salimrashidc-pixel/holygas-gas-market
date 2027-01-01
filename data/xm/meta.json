@@ -1,14 +1,14 @@
 {
  "source": "API XM servapibi.xm.com.co (Gene/Recurso, ConsCombustibleMBTU/Recurso, DemaCome/Sistema)",
  "window": [
-  "2026-11-26",
-  "2026-12-31"
+  "2026-11-27",
+  "2027-01-01"
  ],
  "last_thermal_date": "2026-12-28",
  "last_demand_date": "2026-12-28",
  "chunks": {
-  "chunks_ok": 6,
-  "chunks_fail": 0
+  "chunks_ok": 5,
+  "chunks_fail": 1
  },
- "updated_utc": "2026-12-31T22:03Z"
+ "updated_utc": "2027-01-01T00:55Z"
 }

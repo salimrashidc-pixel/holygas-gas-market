@@ -2,9 +2,9 @@
  "unit": "MBTU/MWh",
  "method": "median implied HR, trailing 30d, bounds 4-20",
  "plants": {
-  "BARRANQUILLA 3": 13.93,
-  "BARRANQUILLA 4": 14.09,
-  "DRUMMOND": 9.91,
+  "BARRANQUILLA 3": 13.9,
+  "BARRANQUILLA 4": 14.08,
+  "DRUMMOND": 9.87,
   "FLORES 4 CC": 7.87,
   "FLORES I CC": 8.35,
   "GUAJIRA 1": 13.1,
@@ -18,7 +18,7 @@
   "TERMOVALLE CC": 8.01,
   "TERMOYOPAL 1": 15.45,
   "TERMOYOPAL 2": 14.28,
-  "TERMOYOPAL G3": 10.12,
+  "TERMOYOPAL G3": 10.13,
   "TERMOYOPAL G4": 10.26,
   "TESORITO": 8.67
  }
